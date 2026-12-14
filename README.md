@@ -1,0 +1,75 @@
+<p align="center"><img src="preview.gif" width="120" alt="Janus"></p>
+
+<h1 align="center">Janus</h1>
+<p align="center">Two faces, two projects · Premiere Pro and After Effects side by side</p>
+
+<p align="center"><a href="https://github.com/1blindspot/janus-releases/releases/latest/download/JanusSetup.exe"><b>⬇ Download Janus for Windows</b></a><br>
+<sub><a href="https://github.com/1blindspot/janus-releases/releases/latest">All versions and release notes</a> · <a href="#español">Español</a></sub></p>
+
+---
+
+Premiere Pro and After Effects normally let you open one window per version. **Janus** opens up to **4 Premiere Pro and 4 After Effects** windows at the same time, each with its own project.
+
+- **Drag and drop** a `.prproj` or `.aep` onto Janus: it opens in the first free window (or drop it on a row to choose).
+- **Recent projects** from Premiere, After Effects and Janus in one list, colour-coded, with search.
+- **Status at a glance**: what each window has open, unsaved changes, and blocking dialogs (with a button to accept them).
+- **Themes** (Midnight, Graphite, Ocean, Daylight), **English and Spanish**, and an animated logo.
+- **Updates itself**: *Check for updates* downloads the new version, checks its SHA-256 and installs it.
+- Light: about 25 MB of RAM.
+
+### Requirements
+
+- Windows 10 or 11, 64-bit.
+- Adobe Premiere Pro and/or After Effects installed (made and tested with the 2026 versions; Janus finds the newest one you have).
+- Enough GPU memory: every window uses its own. Open only what your PC can handle.
+
+### Install
+
+1. Download **JanusSetup.exe** and run it. It installs for your user only (`%LOCALAPPDATA%\Programs\Janus`), no admin rights needed.
+2. The installer isn't code-signed, so Windows may show **"Windows protected your PC"**: click **More info → Run anyway**.
+3. Uninstall from *Settings → Apps → Installed apps → Janus*.
+
+### Good to know
+
+- **Second Premiere and "Premiere quit unexpectedly while a project was open"**: Premiere keeps one shared list of open projects, so a second window sees the first one's project and thinks it crashed. Close that message with **×**. Don't click **Reopen**: it would open the other window's project a second time.
+- Never open the **same project** in two windows at once.
+- How it works: Premiere refuses a second copy while its "already running" lock exists, so Janus releases that lock in the running Premiere just before starting another one. After Effects starts with its own `-m` (multiple instances) option plus a tiny startup script (`janus_startup_stub.jsx` in your After Effects *Scripts\Startup* folder) that only acts when Janus started that window, to open your project.
+- Each window gets its own temporary folder, so their caches don't collide.
+
+<sub>Janus is not affiliated with Adobe. Premiere Pro and After Effects are trademarks of Adobe Inc.</sub>
+
+---
+
+## Español
+
+<p><a href="https://github.com/1blindspot/janus-releases/releases/latest/download/JanusSetup.exe"><b>⬇ Descargar Janus para Windows</b></a></p>
+
+Premiere Pro y After Effects normalmente solo dejan abrir una ventana por versión. **Janus** abre hasta **4 Premiere Pro y 4 After Effects** a la vez, cada uno con su proyecto.
+
+- **Arrastrar y soltar** un `.prproj` o `.aep` sobre Janus: se abre en la primera ventana libre (o suéltalo sobre una fila para elegirla).
+- **Proyectos recientes** de Premiere, After Effects y Janus en una sola lista, por colores y con buscador.
+- **Estado de un vistazo**: qué tiene abierto cada ventana, cambios sin guardar y diálogos que la bloquean (con un botón para aceptarlos).
+- **Temas** (Medianoche, Grafito, Océano, Día), **inglés y español** y logo animado.
+- **Se actualiza solo**: *Buscar actualizaciones* descarga la versión nueva, comprueba su SHA-256 y la instala.
+- Ligero: unos 25 MB de RAM.
+
+### Requisitos
+
+- Windows 10 u 11 de 64 bits.
+- Adobe Premiere Pro y/o After Effects instalados (hecho y probado con las versiones 2026; Janus usa la más reciente que tengas).
+- Memoria de GPU suficiente: cada ventana usa la suya. Abre solo las que tu PC aguante.
+
+### Instalar
+
+1. Descarga **JanusSetup.exe** y ábrelo. Se instala solo para tu usuario (`%LOCALAPPDATA%\Programs\Janus`), sin permisos de administrador.
+2. El instalador no tiene firma digital, así que Windows puede mostrar **«Windows protegió tu PC»**: pulsa **Más información → Ejecutar de todas formas**.
+3. Para desinstalar: *Configuración → Aplicaciones → Aplicaciones instaladas → Janus*.
+
+### Conviene saber
+
+- **Segundo Premiere y «Premiere quit unexpectedly while a project was open»**: Premiere guarda una sola lista compartida de proyectos abiertos, así que la segunda ventana ve el proyecto de la primera y cree que se cerró mal. Cierra ese aviso con la **×**. No pulses **Reopen**: abriría otra vez el proyecto de la otra ventana.
+- Nunca abras el **mismo proyecto** en dos ventanas a la vez.
+- Cómo funciona: Premiere no deja abrir una segunda copia mientras existe su bloqueo de «ya está abierto», así que Janus libera ese bloqueo en el Premiere abierto justo antes de arrancar otro. After Effects arranca con su propia opción `-m` (varias instancias) y un script de inicio mínimo (`janus_startup_stub.jsx` en la carpeta *Scripts\Startup* de After Effects) que solo actúa cuando la ventana la abrió Janus, para abrir tu proyecto.
+- Cada ventana tiene su propia carpeta temporal, así sus cachés no chocan.
+
+<sub>Janus no está afiliado a Adobe. Premiere Pro y After Effects son marcas de Adobe Inc.</sub>
