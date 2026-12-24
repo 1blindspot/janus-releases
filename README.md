@@ -14,7 +14,7 @@ Premiere Pro and After Effects normally let you open one window per version. **J
 - **Recent projects** from Premiere, After Effects and Janus in one list, colour-coded, with search.
 - **Status at a glance**: what each window has open, unsaved changes, and blocking dialogs (with a button to accept them).
 - **Themes** (Midnight, Graphite, Ocean, Daylight), **English and Spanish**, and an animated logo.
-- **Updates itself**: *Check for updates* downloads the new version, checks its SHA-256 and installs it.
+- **Updates itself**: Janus tells you when there is a new version (or press *Check for updates*), downloads the new version, checks its SHA-256 and installs it.
 - Light: about 25 MB of RAM.
 
 ### Requirements
@@ -51,7 +51,7 @@ Premiere Pro y After Effects normalmente solo dejan abrir una ventana por versi�
 - **Proyectos recientes** de Premiere, After Effects y Janus en una sola lista, por colores y con buscador.
 - **Estado de un vistazo**: qué tiene abierto cada ventana, cambios sin guardar y diálogos que la bloquean (con un botón para aceptarlos).
 - **Temas** (Medianoche, Grafito, Océano, Día), **inglés y español** y logo animado.
-- **Se actualiza solo**: *Buscar actualizaciones* descarga la versión nueva, comprueba su SHA-256 y la instala.
+- **Se actualiza solo**: Janus te avisa cuando hay una versión nueva (o pulsa *Buscar actualizaciones*), descarga la versión nueva, comprueba su SHA-256 y la instala.
 - Ligero: unos 25 MB de RAM.
 
 ### Requisitos
