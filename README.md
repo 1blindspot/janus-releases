@@ -11,7 +11,8 @@
 Premiere Pro and After Effects normally let you open one window per version. **Janus** opens up to **4 Premiere Pro and 4 After Effects** windows at the same time, each with its own project.
 
 - **Drag and drop** a `.prproj` or `.aep` onto Janus: it opens in the first free window (or drop it on a row to choose).
-- **Open with Janus** when you right-click a project in Explorer (turn it on in *Settings → Files*).
+- **Open with Janus** when you right-click a project in Explorer (an entry in your user's registry; turn it off in *Settings → Files*).
+- **Guided tutorial** the first time, and again whenever you want from the **?** button.
 - **Recent projects** from Premiere, After Effects and Janus in one list, colour-coded, with search.
 - **Status at a glance**: what each window has open, unsaved changes, and blocking dialogs (with a button to accept them).
 - **Themes** (Midnight, Graphite, Ocean, Daylight), **English and Spanish**, and an animated logo.
@@ -49,7 +50,8 @@ Premiere Pro and After Effects normally let you open one window per version. **J
 Premiere Pro y After Effects normalmente solo dejan abrir una ventana por versión. **Janus** abre hasta **4 Premiere Pro y 4 After Effects** a la vez, cada uno con su proyecto.
 
 - **Arrastrar y soltar** un `.prproj` o `.aep` sobre Janus: se abre en la primera ventana libre (o suéltalo sobre una fila para elegirla).
-- **Abrir con Janus** al hacer clic derecho en un proyecto en el Explorador (se activa en *Ajustes → Archivos*).
+- **Abrir con Janus** al hacer clic derecho en un proyecto en el Explorador (una entrada en el registro de tu usuario; se desactiva en *Ajustes → Archivos*).
+- **Tutorial guiado** la primera vez, y cuando quieras repetirlo con el botón **?**.
 - **Proyectos recientes** de Premiere, After Effects y Janus en una sola lista, por colores y con buscador.
 - **Estado de un vistazo**: qué tiene abierto cada ventana, cambios sin guardar y diálogos que la bloquean (con un botón para aceptarlos).
 - **Temas** (Medianoche, Grafito, Océano, Día), **inglés y español** y logo animado.
